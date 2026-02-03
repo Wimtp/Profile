@@ -35,7 +35,6 @@
     .delay-300 { animation-delay: .3s }
     .delay-400 { animation-delay: .4s }
     .delay-500 { animation-delay: .5s }
-    .delay-600 { animation-delay: .6s }
 
     .card-hover { transition: all .3s ease }
     .card-hover:hover { transform: translateY(-5px) }
@@ -68,113 +67,66 @@
       <p class="max-w-2xl mx-auto text-gray-300 delay-400 animate-fade-up">
         Sinh viên định hướng trở thành Lập trình viên Web, có kiến thức nền tảng về phát triển website và tư duy logic tốt.
       </p>
+
+      <!-- GITHUB -->
+      <div class="flex justify-center gap-4 mt-6 delay-500 animate-fade-up">
+        <a href="https://github.com/vuquochuy" target="_blank"
+           class="w-12 h-12 rounded-full flex items-center justify-center hover:scale-110 transition"
+           style="background: rgba(233,69,96,.2)">
+          <svg class="w-6 h-6" fill="#e94560" viewBox="0 0 24 24">
+            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 
+            6.839 9.489.5.092.682-.217.682-.482
+            0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34
+            -3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463
+            -.908-.62.069-.608.069-.608 1.003.07 1.531
+            1.03 1.531 1.03.892 1.529 2.341 1.087 2.91
+            .831.092-.646.35-1.086.636-1.336-2.22-.253
+            -4.555-1.11-4.555-4.943 0-1.091.39-1.984
+            1.029-2.683-.103-.253-.446-1.27.098-2.647
+            0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112
+            6.836c.85.004 1.705.114 2.504.336
+            1.909-1.294 2.747-1.025 2.747-1.025
+            .546 1.377.203 2.394.1 2.647.64.699
+            1.028 1.592 1.028 2.683 0 3.842-2.339
+            4.687-4.566 4.935.359.309.678.919.678
+            1.852 0 1.336-.012 2.415-.012 2.743
+            0 .267.18.578.688.48C19.138 20.163
+            22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+          </svg>
+        </a>
+      </div>
     </header>
 
     <!-- MAIN -->
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-
       <!-- LEFT -->
       <div class="lg:col-span-2 space-y-8">
-
-        <!-- ABOUT -->
-        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-200 bg-white/5 backdrop-blur">
+        <section class="p-6 rounded-2xl card-hover bg-white/5">
           <h2 class="font-heading text-2xl mb-4">👋 Giới thiệu</h2>
-          <p class="text-gray-300 leading-relaxed">
-            Tôi là sinh viên Công nghệ Thông tin tại Đại học Nam Cần Thơ, định hướng phát triển theo mảng Web Development.
-            Tôi có kiến thức nền tảng về HTML, CSS, JavaScript, Responsive Web Design và tư duy logic tốt.
-            Tôi mong muốn áp dụng kiến thức đã học vào các dự án thực tế.
+          <p class="text-gray-300">
+            Tôi là sinh viên Công nghệ Thông tin tại Đại học Nam Cần Thơ, định hướng phát triển Web.
+            Có kiến thức HTML, CSS, JavaScript và Responsive Web Design.
           </p>
         </section>
 
-        <!-- SKILLS -->
-        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-300 bg-white/5 backdrop-blur">
-          <h2 class="font-heading text-2xl mb-6">💻 Kỹ năng</h2>
-
-          <div class="space-y-4">
-            <div>
-              <div class="flex justify-between mb-1">
-                <span>HTML / CSS</span><span class="text-[#e94560]">85%</span>
-              </div>
-              <div class="h-2 bg-white/10 rounded">
-                <div class="h-full w-[85%] bg-gradient-to-r from-[#e94560] to-[#ff6b6b] rounded"></div>
-              </div>
-            </div>
-
-            <div>
-              <div class="flex justify-between mb-1">
-                <span>JavaScript</span><span class="text-[#e94560]">75%</span>
-              </div>
-              <div class="h-2 bg-white/10 rounded">
-                <div class="h-full w-[75%] bg-gradient-to-r from-[#e94560] to-[#ff6b6b] rounded"></div>
-              </div>
-            </div>
-
-            <div>
-              <div class="flex justify-between mb-1">
-                <span>Responsive Web Design</span><span class="text-[#e94560]">80%</span>
-              </div>
-              <div class="h-2 bg-white/10 rounded">
-                <div class="h-full w-[80%] bg-gradient-to-r from-[#e94560] to-[#ff6b6b] rounded"></div>
-              </div>
-            </div>
-
-            <div>
-              <div class="flex justify-between mb-1">
-                <span>Teamwork & Problem Solving</span><span class="text-[#e94560]">80%</span>
-              </div>
-              <div class="h-2 bg-white/10 rounded">
-                <div class="h-full w-[80%] bg-gradient-to-r from-[#e94560] to-[#ff6b6b] rounded"></div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-400 bg-white/5 backdrop-blur">
+        <section class="p-6 rounded-2xl card-hover bg-white/5">
           <h2 class="font-heading text-2xl mb-6">📂 Dự án</h2>
-
-          <div class="space-y-5">
-            <div>
-              <h3 class="text-xl font-semibold">Website Quản Lý Quán Cà Phê</h3>
-              <p class="text-gray-400">2024 – 02/2025</p>
-              <p class="text-gray-300 mt-2">
-                Website giúp quản lý sản phẩm, đơn hàng và doanh thu cơ bản cho quán cà phê.
-                Công nghệ: HTML, CSS, JavaScript, MySQL (cơ bản).
-              </p>
-            </div>
-
-            <div>
-              <h3 class="text-xl font-semibold">Website Bán Hàng Mini</h3>
-              <p class="text-gray-400">2025 – 01/2026</p>
-              <p class="text-gray-300 mt-2">
-                Website bán hàng mini với chức năng hiển thị sản phẩm, giỏ hàng và form liên hệ.
-                Vai trò: Frontend Developer.
-              </p>
-            </div>
-          </div>
+          <p class="text-gray-300">
+            🔹 Website Quản Lý Quán Cà Phê<br>
+            🔹 Website Bán Hàng Mini
+          </p>
         </section>
       </div>
 
       <!-- RIGHT -->
       <div class="space-y-8">
-
-        <!-- CONTACT -->
-        <section class="p-6 rounded-2xl card-hover opacity-0 animate-fade-up delay-300 bg-white/5 backdrop-blur">
+        <section class="p-6 rounded-2xl card-hover bg-white/5">
           <h2 class="font-heading text-2xl mb-5">📞 Liên hệ</h2>
-
-          <ul class="space-y-4 text-gray-300">
+          <ul class="space-y-2 text-gray-300">
             <li>📧 vuuhuy89@gmail.com</li>
             <li>📱 0919 258 827</li>
             <li>📍 Cần Thơ, Việt Nam</li>
           </ul>
-        </section>
-
-        <!-- EDUCATION -->
-        <section class="p-6 rounded-2xl card-hover opacity-0 animate-fade-up delay-400 bg-white/5 backdrop-blur">
-          <h2 class="font-heading text-2xl mb-4">🎓 Học vấn</h2>
-          <p class="font-semibold">ĐH Nam Cần Thơ</p>
-          <p class="text-gray-400">Cử nhân Công nghệ Thông tin</p>
-          <p class="text-gray-400">10/2022 – Hiện tại</p>
         </section>
 
         <a href="mailto:vuuhuy89@gmail.com"
@@ -187,7 +139,6 @@
     <footer class="text-center mt-16 text-gray-400">
       © 2026 Vưu Quốc Huy
     </footer>
-
   </div>
 </div>
 </body>
